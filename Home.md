@@ -16,6 +16,7 @@
  - MVP模式的简要概括和Google的android-architecture
  - RxJava/Retrofit/RxBus/GreenDao/OkHttp3等简要介绍
 
+***
 ### 基础底层搭建 / SETUP
 - **`Lesson 5`** **底层的搭建的重要性**
  - 开始我们的项目的新建 - `development start`
@@ -30,6 +31,7 @@
  - Common/Model/View/Presenter层涵盖哪些内容该搭建
  - Network网络层的搭建
 
+***
 ### 功能设计&开发 / SPECIFICATION
 - **`Lesson 8-9`** **授权相关功能设计和开发**
  - 授权功能的实现思路
@@ -61,6 +63,8 @@
  - 设置功能页面和功能实现
  - 通知功能页面和功能实现
 
+***
+### 其他设计 / CACHE/EXCEPTION...
 - **`Lesson 12-13`** **全局异常处理**
  - 为什么要处理异常
  - 如何设计全局异常处理
@@ -76,5 +80,4 @@
 - **`Lesson 12-13`** **其他问题**
  - OOM问题是如何出现的 & 如何避免OOM问题的出现
  - 
-
 
