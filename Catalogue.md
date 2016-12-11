@@ -1,11 +1,11 @@
 此文档整体涵盖所有的课程目录
 
 
-- [项目概要 / OUTLINE](https://github.com/Yat3s/OpenCourse/wiki/Catalogue#项目概要 / OUTLINE)
-- [基础底层搭建 / SETUP]()
-- [功能设计&开发 / SPECIFICATION]()
-- [其他设计 / PROBLEMS]()
-- [测试上线 / RELEASE & TESTING]()
+- [项目概要 / OUTLINE](https://github.com/Yat3s/OpenCourse/wiki/Catalogue#%E9%A1%B9%E7%9B%AE%E6%A6%82%E8%A6%81--outline)
+- [基础底层搭建 / SETUP](https://github.com/Yat3s/OpenCourse/wiki/Catalogue#%E5%9F%BA%E7%A1%80%E5%BA%95%E5%B1%82%E6%90%AD%E5%BB%BA--setup)
+- [功能设计&开发 / SPECIFICATION](https://github.com/Yat3s/OpenCourse/wiki/Catalogue#%E5%8A%9F%E8%83%BD%E8%AE%BE%E8%AE%A1%E5%BC%80%E5%8F%91--specification)
+- [其他设计 / PROBLEMS](https://github.com/Yat3s/OpenCourse/wiki/Catalogue#%E5%85%B6%E4%BB%96%E8%AE%BE%E8%AE%A1--problems)
+- [测试上线 / RELEASE & TESTING](https://github.com/Yat3s/OpenCourse/wiki/Catalogue#%E6%B5%8B%E8%AF%95%E4%B8%8A%E7%BA%BF--release--testing)
 
 ***
 
