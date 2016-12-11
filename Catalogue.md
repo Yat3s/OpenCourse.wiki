@@ -39,7 +39,7 @@
  - Gradle的优化和加速技巧
 
 - **`Lesson 8-9`** **底层搭建**
- - Common/Model/View/Presenter层涵盖哪些内容该搭建
+ - Common/Model/View/Presenter层涵盖哪些内容
  - Network网络层的搭建
 
 ***
