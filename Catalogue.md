@@ -29,14 +29,14 @@
 
 ***
 ### 基础底层搭建 / SETUP
-- **`Lesson 5`** **底层的搭建的重要性**
+- **`Lesson 5-6`** **工欲善其事必先利其器**
+ - Android Studio 快键键/插件/工具等介绍
+ - Gradle的优化和加速技巧
+
+- **`Lesson 7`** **底层的搭建的重要性**
  - 开始我们的项目的新建 - `development start`
  - 结合架构文档概述如何架构好整个项目
  - 结合架构文档概述项目分包的理念
-
-- **`Lesson 6-7`** **工欲善其事必先利其器**
- - Android Studio 快键键/插件/工具等介绍
- - Gradle的优化和加速技巧
 
 - **`Lesson 8-9`** **底层搭建**
  - Common/Model/View/Presenter层涵盖哪些内容
